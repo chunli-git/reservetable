@@ -101,3 +101,10 @@ Ce projet met en pratique plusieurs compétences importantes en développement f
 Le projet est fonctionnel et représente une première version complète d’un système de réservation de restaurant côté front-end.
 
 Il pourra être amélioré par la suite avec un back-end, une base de données et une authentification utilisateur.
+
+
+# ReserveTable — Restaurant Reservation System
+
+## Live Demo
+
+Application déployée : [ReserveTable Live Demo](https://reservetable-vercel.vercel.app/)
